@@ -253,7 +253,7 @@ Durante esta semana de trabajo, se realizaron los siguientes commits en el repos
     - Merge branch 'gio-gigi:master' into master
     Author: diego <dcorreanavarrete@gmail.com>
 
-## 12.Se creó el enlace entre las páginas de registro y login #27
+12.Se creó el enlace entre las páginas de registro y login #27
     Merge pull request #27 from Lorenzo2345612/master
     Author: Giovanna Esmeralda Chavez Espino
     Lorenzo2345612 added 2 commits:
@@ -261,7 +261,7 @@ Durante esta semana de trabajo, se realizaron los siguientes commits en el repos
     - Merge branch 'master' of https://github.com/Lorenzo2345612/presentation-maker
     Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
 
-## 13.Se integró el backend con el frontend para visualizar presentaciones #28
+13.Se integró el backend con el frontend para visualizar presentaciones #28
     Merge pull request #28 from Lorenzo2345612/master
     Author: Giovanna Esmeralda Chavez Espino
     Lorenzo2345612 added 4 commits:
@@ -271,7 +271,7 @@ Durante esta semana de trabajo, se realizaron los siguientes commits en el repos
     - Se modificó la lógica del hook que controla la visualización de la presentación
     Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
 
-## 14.Se agregó la navegación a la aplicación y se modificó la lógica del registro #29
+14.Se agregó la navegación a la aplicación y se modificó la lógica del registro #29
    Merge pull request #29 from Lorenzo2345612/master
    Author: Giovanna Esmeralda Chavez Espino
    Lorenzo2345612 added 7 commits:
@@ -284,7 +284,7 @@ Durante esta semana de trabajo, se realizaron los siguientes commits en el repos
    - Se agregó el botón de regresar a la pantalla anterior
    Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
 
-## 15. Corrigiendo creacion de usuarios admin #30
+15. Corrigiendo creacion de usuarios admin #30
    Merge pull request #30 from Diego-lvan/master
    Author: Giovanna Esmeralda Chavez Espino
    Diego-lvan added 2 commits:
@@ -292,7 +292,7 @@ Durante esta semana de trabajo, se realizaron los siguientes commits en el repos
    - Merge remote-tracking branch 'refs/remotes/origin/master'
    Author: diego <dcorreanavarrete@gmail.com>
 
-## 16. Integración de la página de registro de usuarios en el panel de admin. #31
+16. Integración de la página de registro de usuarios en el panel de admin. #31
    Merge pull request #31 from 42101656/master
    Author: Giovanna Esmeralda Chavez Espino
    42101656 added 16 commits:
@@ -314,7 +314,7 @@ Durante esta semana de trabajo, se realizaron los siguientes commits en el repos
    - Se modifica la manera en que se elige el tipo de usuario
    Author: 42101656 <42101656@uaz.edu.mx>
 
-## 17. Se agregó el título a cada presentación #32
+17. Se agregó el título a cada presentación #32
    Merge pull request #32 from Lorenzo2345612/master
    Author: Giovanna Esmeralda Chavez Espino
    Lorenzo2345612 added 8 commits:
@@ -328,14 +328,14 @@ Durante esta semana de trabajo, se realizaron los siguientes commits en el repos
    - Se crearon los mensajes personalizados de errores
    Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
 
-## 18. Update README.md #33
+18. Update README.md #33
    Merge pull request #33 from Diego-lvan/master
    Author: Giovanna Esmeralda Chavez Espino
    Diego-lvan added 1 commit:
    - Update README.md
    Author: diego <dcorreanavarrete@gmail.com>
 
-## 19. Creación del mensaje de confirmación #34
+19. Creación del mensaje de confirmación #34
    Merge pull request #34 from Lorenzo2345612/master
    Author: Giovanna Esmeralda Chavez Espino
    Lorenzo2345612 added 5 commits:

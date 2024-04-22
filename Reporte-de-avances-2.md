@@ -345,3 +345,33 @@ Durante esta semana de trabajo, se realizaron los siguientes commits en el repos
    - Se agregaron los métodos para mostrar el mensaje
    - Merge branch 'master' of https://github.com/Lorenzo2345612/presentation-maker
    Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
+
+Para este segundo reporte de avances se calcularon un total de 194 commits, existiendo una diferencia respecto al sprint anterior, dando un total de 360 commits. A continuación se muestran los avances funcionales:
+
+1. **Login:**
+   - El usuario administrador ya puede iniciar sesión.
+
+   ![Login](https://github.com/NoeWil/presentation-maker/assets/98726139/d6e8d555-1239-441f-838f-1140feccd6cc)
+
+2. **Pantalla del home/ vista del usuario administrador.**
+   
+   ![Home](https://github.com/NoeWil/presentation-maker/assets/98726139/c2858b6d-2f98-49dc-9ad8-153cc5ece4b7)
+
+3. **Pantalla de crear presentación:**
+   - Botón de crear presentación.
+   - Pantalla para registrar una nueva presentación.
+   - Centro de ayuda/tipos de letra/tipos de grosor de letras.
+
+4. **Ingresar contenido de la presentación y preview de la presentación:**
+   - Subir presentación.
+   - Lista de presentaciones realizadas.
+   - Visualizar presentaciones de la lista de presentaciones.
+   - Visualizar presentación en pantalla completa.
+
+5. **Registro de usuarios:**
+   - Espectador/Administrador.
+   - Ejemplo de un registro de usuario espectador.
+   - Mensaje de confirmación al registrar un usuario.
+   - Vista/Panel del usuario espectador.
+
+6. **Funcionalidad de cierre de sesión.**

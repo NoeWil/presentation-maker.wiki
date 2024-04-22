@@ -306,7 +306,7 @@ proyecto. Todos los mensajes de commits y pull request se muestran a continuaci�
 
 En general se realizaron 166 commits en una sola semana, así mismo se muestran los resultados de haber completado las tareas anteriores en donde se obtuvieron los siguientes resultados:
 
-### Área de Backend: Actividades completadas y funcionando correctamente
+## Área de Backend: Actividades completadas y funcionando correctamente
 
 1. **Login:**
 
@@ -324,7 +324,7 @@ En el área de backend, las actividades completadas funcionan correctamente:
 
 ![Backend](https://github.com/NoeWil/presentation-maker/assets/98726139/0c47aca6-cce0-407b-98b2-e8e310c31ff3)
 
-### PLAN DE ACCIÓN
+## PLAN DE ACCIÓN
 
 Se espera mejorar los resultados y continuar trabajando en tareas específicas para cada miembro del equipo:
 

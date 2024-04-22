@@ -285,63 +285,63 @@ Durante esta semana de trabajo, se realizaron los siguientes commits en el repos
    Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
 
 ## 15. Corrigiendo creacion de usuarios admin #30
-Merge pull request #30 from Diego-lvan/master
-Author: Giovanna Esmeralda Chavez Espino
-Diego-lvan added 2 commits:
-- corrigiendo creacion de usuarios admins
-- Merge remote-tracking branch 'refs/remotes/origin/master'
-Author: diego <dcorreanavarrete@gmail.com>
+   Merge pull request #30 from Diego-lvan/master
+   Author: Giovanna Esmeralda Chavez Espino
+   Diego-lvan added 2 commits:
+   - corrigiendo creacion de usuarios admins
+   - Merge remote-tracking branch 'refs/remotes/origin/master'
+   Author: diego <dcorreanavarrete@gmail.com>
 
 ## 16. Integración de la página de registro de usuarios en el panel de admin. #31
-Merge pull request #31 from 42101656/master
-Author: Giovanna Esmeralda Chavez Espino
-42101656 added 16 commits:
-- Se elimina la dependencia material-ui
-- Se añade un campo para la comparación de las contraseñas
-- Se cambian los iconos de material-ui y se modifican los mensajes de error
-- Se ubica mejor el icono de show/hide password
-- Se modifica para que se redireccione a / en caso de ir a /register y estar logueado
-- Se agrega la validación de que ambas contraseñas sean iguales
-- Se agrega la ruta para el panel de registro de usuarios
-- Se agrega la ruta para ir a la página de registro en el panel de admin
-- Se implementa la lógica para la creación de usuarios en el panel de admin
-- Se agrega el campo para el rol del usuario
-- Se crea el hook para cambiar de estado el icono de seleccionar el usuario
-- Se crea el hook para la creación de usuarios en el panel de admin
-- Se crea la página para el registro de admins o espectadores
-- Se crea el archivo de estilos para la página de registro de usuarios
-- Merge branch 'gio-gigi:master' into master
-- Se modifica la manera en que se elige el tipo de usuario
-Author: 42101656 <42101656@uaz.edu.mx>
+   Merge pull request #31 from 42101656/master
+   Author: Giovanna Esmeralda Chavez Espino
+   42101656 added 16 commits:
+   - Se elimina la dependencia material-ui
+   - Se añade un campo para la comparación de las contraseñas
+   - Se cambian los iconos de material-ui y se modifican los mensajes de error
+   - Se ubica mejor el icono de show/hide password
+   - Se modifica para que se redireccione a / en caso de ir a /register y estar logueado
+   - Se agrega la validación de que ambas contraseñas sean iguales
+   - Se agrega la ruta para el panel de registro de usuarios
+   - Se agrega la ruta para ir a la página de registro en el panel de admin
+   - Se implementa la lógica para la creación de usuarios en el panel de admin
+   - Se agrega el campo para el rol del usuario
+   - Se crea el hook para cambiar de estado el icono de seleccionar el usuario
+   - Se crea el hook para la creación de usuarios en el panel de admin
+   - Se crea la página para el registro de admins o espectadores
+   - Se crea el archivo de estilos para la página de registro de usuarios
+   - Merge branch 'gio-gigi:master' into master
+   - Se modifica la manera en que se elige el tipo de usuario
+   Author: 42101656 <42101656@uaz.edu.mx>
 
 ## 17. Se agregó el título a cada presentación #32
-Merge pull request #32 from Lorenzo2345612/master
-Author: Giovanna Esmeralda Chavez Espino
-Lorenzo2345612 added 8 commits:
-- Se agregó el título en el creador de presentaciones
-- Se agregó el manejo del título en el creador de presentaciones
-- Se agregó la función que actualiza el nombre del título cuando se escribe el mismo
-- Se actualizó la lógica para agregar el título en la petición
-- Se actualizó la lógica de manejo de errores al subir una presentación
-- Se agregó el campo de creador al modelo de PresentationInfo
-- Se agrego el nombre del creador a cada presentación en la lista de presentaciones
-- Se crearon los mensajes personalizados de errores
-Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
+   Merge pull request #32 from Lorenzo2345612/master
+   Author: Giovanna Esmeralda Chavez Espino
+   Lorenzo2345612 added 8 commits:
+   - Se agregó el título en el creador de presentaciones
+   - Se agregó el manejo del título en el creador de presentaciones
+   - Se agregó la función que actualiza el nombre del título cuando se escribe el mismo
+   - Se actualizó la lógica para agregar el título en la petición
+   - Se actualizó la lógica de manejo de errores al subir una presentación
+   - Se agregó el campo de creador al modelo de PresentationInfo
+   - Se agrego el nombre del creador a cada presentación en la lista de presentaciones
+   - Se crearon los mensajes personalizados de errores
+   Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
 
 ## 18. Update README.md #33
-Merge pull request #33 from Diego-lvan/master
-Author: Giovanna Esmeralda Chavez Espino
-Diego-lvan added 1 commit:
-- Update README.md
-Author: diego <dcorreanavarrete@gmail.com>
+   Merge pull request #33 from Diego-lvan/master
+   Author: Giovanna Esmeralda Chavez Espino
+   Diego-lvan added 1 commit:
+   - Update README.md
+   Author: diego <dcorreanavarrete@gmail.com>
 
 ## 19. Creación del mensaje de confirmación #34
-Merge pull request #34 from Lorenzo2345612/master
-Author: Giovanna Esmeralda Chavez Espino
-Lorenzo2345612 added 5 commits:
-- modificación de la modal de confirmación
-- se creó el contexto del mensaje de confirmación
-- Se añadió el contexto a la aplicación global
-- Se agregaron los métodos para mostrar el mensaje
-- Merge branch 'master' of https://github.com/Lorenzo2345612/presentation-maker
-Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
+   Merge pull request #34 from Lorenzo2345612/master
+   Author: Giovanna Esmeralda Chavez Espino
+   Lorenzo2345612 added 5 commits:
+   - modificación de la modal de confirmación
+   - se creó el contexto del mensaje de confirmación
+   - Se añadió el contexto a la aplicación global
+   - Se agregaron los métodos para mostrar el mensaje
+   - Merge branch 'master' of https://github.com/Lorenzo2345612/presentation-maker
+   Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>

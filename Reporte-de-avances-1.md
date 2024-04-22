@@ -309,19 +309,20 @@ En general se realizaron 166 commits en una sola semana, así mismo se muestran 
 ### Área de Backend: Actividades completadas y funcionando correctamente
 
 1. **Login:**
-   - Implementación de la lógica para almacenar nuevas cuentas de usuario.
-   - Creación y conexión de la base de datos.
-   - Desarrollo de la funcionalidad de inicio de sesión para administradores.
-   - Incorporación de un error handler en los middlewares para manejar errores.
-   - Cambio en la forma de manejar los roles del sistema.
+
+   ![Login](https://github.com/NoeWil/presentation-maker/assets/98726139/533ffc24-c8f1-455b-ade7-e8783346696c)
 
 2. **Home Page:**
-   - No se especificaron tareas completadas relacionadas con el backend en este área.
+
+   ![Home page](https://github.com/NoeWil/presentation-maker/assets/98726139/53064367-b7f9-4e18-92f2-d3749c0abd12)
 
 3. **Presentation-Maker:**
-   - Método que agrega un administrador por defecto.
-   - Reparación del issue 1 relacionado con la interfaz de presentaciones que se subirán al sistema.
-   - Implementación del método de conexión de la aplicación a la API para subir presentaciones.
+
+   ![Presentation-Maker](https://github.com/NoeWil/presentation-maker/assets/98726139/a780ce16-7336-4f42-bd34-9187fa4bc592)
+
+En el área de backend, las actividades completadas funcionan correctamente:
+
+![Backend](https://github.com/NoeWil/presentation-maker/assets/98726139/0c47aca6-cce0-407b-98b2-e8e310c31ff3)
 
 ### PLAN DE ACCIÓN
 

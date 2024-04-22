@@ -42,7 +42,7 @@ que permitió un progreso integral en el desarrollo.
 | Creación y conexión de la base de datos                   | 60 minutos      | 45 minutos        | Backend            | Completada|
 | Desarrollar la funcionalidad de inicio de sesión para administradores.| 1.5 hr       | 70 minutos        | Backend            | Completada|
 
-### Noe Hernández (Backend):
+### Noé Hernández:
 | Tareas Realizadas | Tiempo estimado | Tiempo completado | Área de Desarrollo | Estado    |
 |--------------------|-----------------|-------------------|--------------------|-----------|
 | No trabajó en actividades                                   | -               | -                 | -                  | -         |

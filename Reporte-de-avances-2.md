@@ -395,14 +395,15 @@ Para este segundo reporte de avances se calcularon un total de 194 commits, exis
    ![Visualizar presentaciones](https://github.com/NoeWil/presentation-maker/assets/98726139/5d348e32-feb7-4284-b351-e55c26fad337)
 
    - Visualizar presentación en pantalla completa.
-
-   ![Visualizar presentaciones](https://github.com/NoeWil/presentation-maker/assets/98726139/58e17bd2-c64a-4f09-bd07-d9fcbe189c05)
-
+   
+   ![Visualizar completa](https://github.com/NoeWil/presentation-maker/assets/98726139/e591705b-e6b5-4eb0-b672-6916d334f675)
 
 5. **Registro de usuarios:**
    - Espectador/Administrador.
 
    ![Espectador - Administrador](https://github.com/NoeWil/presentation-maker/assets/98726139/fd6eb9cd-444b-4708-a859-ef1d261bdd34)
+
+   ![Admin](https://github.com/NoeWil/presentation-maker/assets/98726139/43096d18-70de-4bc3-9bf0-6d3684cba677)
 
    - Ejemplo de un registro de usuario espectador.
 

@@ -20,7 +20,7 @@ Durante esta semana, se lograron avances significativos en diferentes áreas del
 proyecto. El equipo se centró en tareas tanto como de frontend como de backend, lo
 que permitió un progreso integral en el desarrollo.
 
-### Lorenzo Trujillo (Frontend):
+### Lorenzo Trujillo
 | Tareas Realizadas                                          | Tiempo estimado | Tiempo completado | Área de Desarrollo | Estado    |
 |------------------------------------------------------------|-----------------|-------------------|--------------------|-----------|
 | Visualización de las presentaciones                        | 60 minutos      | 53 minutos        | Fronted            | Completada|
@@ -29,20 +29,20 @@ que permitió un progreso integral en el desarrollo.
 | Interfaz de creación de nuevas presentaciones             | 60 minutos      | 40 minutos        | Fronted            | Completada|
 | Visualización en tiempo real de la edición de la presentación.| 1 h.          | 4:35 hrs.         | Fronted            | Completada|
 
-### Omar Luna (Frontend/Backend):
+### Omar Luna
 | Tareas Realizadas                                          | Tiempo estimado | Tiempo completado | Área de Desarrollo | Estado    |
 |------------------------------------------------------------|-----------------|-------------------|--------------------|-----------|
 | Visualización y estilo de inicio de sesión                 | 1.5 hr          | 70 minutos        | Fronted            | Completada|
 | Implementación de la lógica en la conexión del front end y back end de inicio de sesión.| 70 minutos | 30 minutos        | Frontend/Backend   | No terminada|
 
-### Diego Correa (Backend):
+### Diego Correa
 | Tareas Realizadas                                          | Tiempo estimado | Tiempo completado | Área de Desarrollo | Estado    |
 |------------------------------------------------------------|-----------------|-------------------|--------------------|-----------|
 | Implementar la lógica para almacenar nuevas cuentas de usuario.| 60 minutos   | 60 minutos        | Backend            | Completada|
 | Creación y conexión de la base de datos                   | 60 minutos      | 45 minutos        | Backend            | Completada|
 | Desarrollar la funcionalidad de inicio de sesión para administradores.| 1.5 hr       | 70 minutos        | Backend            | Completada|
 
-### Noé Hernández:
+### Noé Hernández
 | Tareas Realizadas | Tiempo estimado | Tiempo completado | Área de Desarrollo | Estado    |
 |--------------------|-----------------|-------------------|--------------------|-----------|
 | No trabajó en actividades                                   | -               | -                 | -                  | -         |
@@ -94,15 +94,15 @@ proyecto. Todos los mensajes de commits y pull request se muestran a continuaci�
    - Author: diego <dcorreanavarrete@gmail.com>
    
 3. Visualización de las presentaciones usadas en desarrollo para probar la comunicación entre las funciones que realizará ese trabajo en desarrollo. #3  
-   - Merge pull request #3 from Lorenzo2345612/master  
-   - Author: Giovanna Esmeralda Chavez Espino  
-   - Lorenzo2345612 added 7 commits:  
+  - Merge pull request #3 from Lorenzo2345612/master  
+  - Author: Giovanna Esmeralda Chavez Espino  
+  - Lorenzo2345612 added 7 commits:  
      - Adición de las constantes para el estado de una petición HTTP.  
      - Creación de una interfaz vacía para el presentation model.  
      - Actualización del hook usePresentationList para obtener una lista de presentaciones.
      - Creación de la página home para la primera visualización de una lista de presentaciones.
      - Adición del componente Home al componente App para pruebas del hookusePresentationList.
-   - Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
+  - Author: Lorenzo Trujillo <lorenzotrujiillorojas12@gmail.com>
 
 4. Finalización de la vista para la lista de presentaciones #4  
    - Merge pull request #4 from Lorenzo2345612/master  

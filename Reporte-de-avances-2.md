@@ -50,7 +50,7 @@ Durante esta semana, se lograron avances significativos en diferentes áreas del
 | Implementar la lógica para guardar presentaciones en formato txt en el sistema| 30 minutos| 25 minutos| Backend| Completada |
 | Implementar la lógica para recuperar y mostrar la lista de presentaciones disponibles| 15 minutos| 15 minutos| Backend| Completada |
 
-### Noé Hernández (Backend):
+### Noé Hernández:
 | Tareas Realizadas | Tiempo estimado | Tiempo completado | Área de Desarrollo | Estado    |
 |--------------------|-----------------|-------------------|--------------------|-----------|
 | No trabajó en actividades                                   | -               | -                 | -                  | -         |
@@ -359,19 +359,61 @@ Para este segundo reporte de avances se calcularon un total de 194 commits, exis
 
 3. **Pantalla de crear presentación:**
    - Botón de crear presentación.
+
+   ![Pantalla crear](https://github.com/NoeWil/presentation-maker/assets/98726139/6e5c4012-c5c8-4b46-97b3-74069a23c4e9)
+
    - Pantalla para registrar una nueva presentación.
+   
+   ![Pantalla registrar](https://github.com/NoeWil/presentation-maker/assets/98726139/30a1f905-c547-45cc-b6da-48c2fa134c0c)
+
    - Centro de ayuda/tipos de letra/tipos de grosor de letras.
 
+   ![Centro de ayuda](https://github.com/NoeWil/presentation-maker/assets/98726139/6f6bd8f2-a486-44ba-b839-2484a9a1ad31)
+
+   ![Centro de ayuda 2](https://github.com/NoeWil/presentation-maker/assets/98726139/6548a2f5-719d-4f70-9c42-91300c387c26)
+
+
+
 4. **Ingresar contenido de la presentación y preview de la presentación:**
+   
+   ![Ingresar contenido](https://github.com/NoeWil/presentation-maker/assets/98726139/9672b316-b408-4117-8ab1-67c7435342ea)
+
    - Subir presentación.
+
+   ![Subir presentacion](https://github.com/NoeWil/presentation-maker/assets/98726139/57a26ec6-80b7-4f7c-b55d-98875600bc28)
+
    - Lista de presentaciones realizadas.
+
+   
+   ![Lista de presentaciones](https://github.com/NoeWil/presentation-maker/assets/98726139/443cf185-4f70-43d9-a725-69e1080564c1)
+   
    - Visualizar presentaciones de la lista de presentaciones.
+
+   
+   ![Visualizar presentaciones](https://github.com/NoeWil/presentation-maker/assets/98726139/5d348e32-feb7-4284-b351-e55c26fad337)
+
    - Visualizar presentación en pantalla completa.
+
+   ![Visualizar presentaciones](https://github.com/NoeWil/presentation-maker/assets/98726139/58e17bd2-c64a-4f09-bd07-d9fcbe189c05)
+
 
 5. **Registro de usuarios:**
    - Espectador/Administrador.
+
+   ![Espectador - Administrador](https://github.com/NoeWil/presentation-maker/assets/98726139/fd6eb9cd-444b-4708-a859-ef1d261bdd34)
+
    - Ejemplo de un registro de usuario espectador.
+
+   ![Ejemplo registro](https://github.com/NoeWil/presentation-maker/assets/98726139/e040545c-59c2-4050-91a2-d5f92a358cd0)
+
    - Mensaje de confirmación al registrar un usuario.
+
+   ![Confirmacion registro](https://github.com/NoeWil/presentation-maker/assets/98726139/d4e3ad91-65ad-4b3f-b200-5fe38cdec101)
+
    - Vista/Panel del usuario espectador.
 
+   ![Vista panel}](https://github.com/NoeWil/presentation-maker/assets/98726139/f830f1f5-f791-4151-accc-aa4aa1998f39)
+
 6. **Funcionalidad de cierre de sesión.**
+
+   ![Cierre sesion](https://github.com/NoeWil/presentation-maker/assets/98726139/95d00f78-3387-4486-952e-958a25ecb77e)

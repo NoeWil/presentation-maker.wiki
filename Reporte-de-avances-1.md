@@ -1,8 +1,3 @@
-# PROYECTO: "Presentation-maker"
-**Team 4 - BugHunters**
-
-## Reporte de avances #1
-
 ## INTRODUCCIÓN:
 Este reporte detalla el progreso realizado durante la semana del 04 al 08 de marzo en
 el proyecto presentation-maker. Se destacan las actividades realizadas, los avances en
